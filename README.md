@@ -14,15 +14,15 @@ x install kube-score
 
 ## Code insight
 
-Total: **16,888** lines of code across **268** files in the top 5 languages.
+Total: **17,661** lines of code across **280** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,227 | 189 | 1,405 | 78 |
-| Yaml | 6,864 | 6 | 858 | 184 |
-| Css | 810 | 27 | 270 | 2 |
+| Go | 8,523 | 259 | 1,444 | 80 |
+| Yaml | 7,229 | 6 | 854 | 194 |
+| Css | 813 | 27 | 271 | 2 |
 | JavaScript | 478 | 36 | 61 | 1 |
-| Tsx | 185 | 1 | 34 | 3 |
+| Tsx | 294 | 2 | 37 | 3 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.20.0` (2025-04-28)
-- **Last commit**: 2026-05-20
+- **Last commit**: 2026-12-01
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 3,103 · **Forks**: 203 · **Open issues**: 187 · **Contributors**: 36
+- **Stars**: 3,103 · **Forks**: 204 · **Open issues**: 187 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 400 · **Open PRs**: 17 · **Closed issues**: 150 · **Open issues**: 37 · **Commits**: 784
+- **Releases**: 40 · **Merged PRs**: 410 · **Open PRs**: 1 · **Closed issues**: 158 · **Open issues**: 29 · **Commits**: 797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 360d | 2025-12-06 | 0 | 3 | 9 | 0 | 2 | 2 |
-| last720d | 2024-12-11 | 1 | 16 | 11 | 3 | 7 | 20 |
+| 30d | 2026-11-02 | 0 | 6 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-03 | 0 | 6 | 1 | 0 | 0 | 9 |
+| 90d | 2026-09-03 | 0 | 8 | 1 | 1 | 0 | 11 |
+| last180d | 2026-06-05 | 0 | 10 | 1 | 1 | 0 | 13 |
+| 360d | 2025-12-07 | 0 | 13 | 1 | 2 | 0 | 15 |
+| last720d | 2024-12-12 | 1 | 25 | 1 | 8 | 2 | 33 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for kube-score lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T13:48:05Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T19:46:09Z._
