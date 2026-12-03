@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,103 · **Forks**: 204 · **Open issues**: 187 · **Contributors**: 39
+- **Stars**: 3,101 · **Forks**: 204 · **Open issues**: 187 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 410 · **Open PRs**: 1 · **Closed issues**: 158 · **Open issues**: 29 · **Commits**: 797
+- **Releases**: 40 · **Merged PRs**: 410 · **Open PRs**: 1 · **Closed issues**: 159 · **Open issues**: 28 · **Commits**: 797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 6 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-03 | 0 | 6 | 1 | 0 | 0 | 9 |
-| 90d | 2026-09-03 | 0 | 8 | 1 | 1 | 0 | 11 |
-| last180d | 2026-06-05 | 0 | 10 | 1 | 1 | 0 | 13 |
-| 360d | 2025-12-07 | 0 | 13 | 1 | 2 | 0 | 15 |
-| last720d | 2024-12-12 | 1 | 25 | 1 | 8 | 2 | 33 |
+| 30d | 2026-11-03 | 0 | 6 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-04 | 0 | 6 | 1 | 0 | 0 | 9 |
+| 90d | 2026-09-04 | 0 | 8 | 1 | 1 | 0 | 11 |
+| last180d | 2026-06-06 | 0 | 10 | 1 | 1 | 0 | 13 |
+| 360d | 2025-12-08 | 0 | 13 | 1 | 2 | 0 | 15 |
+| last720d | 2024-12-13 | 1 | 25 | 1 | 8 | 2 | 33 |
 
 ## Release assets
 
@@ -89,7 +89,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **21** distros on [repology.org](https://repology.org/project/kube-score). **9** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+Reported by **22** distros on [repology.org](https://repology.org/project/kube-score). **10** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -105,4 +105,4 @@ Install metadata for kube-score lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T19:46:09Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:19:50Z._
