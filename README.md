@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,102 · **Forks**: 204 · **Open issues**: 187 · **Contributors**: 39
+- **Stars**: 3,103 · **Forks**: 204 · **Open issues**: 187 · **Contributors**: 39
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 6 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-05 | 0 | 6 | 1 | 0 | 0 | 9 |
-| 90d | 2026-09-05 | 0 | 8 | 1 | 1 | 0 | 11 |
-| last180d | 2026-06-07 | 0 | 10 | 1 | 1 | 0 | 13 |
-| 360d | 2025-12-09 | 0 | 12 | 1 | 2 | 0 | 15 |
-| last720d | 2024-12-14 | 1 | 25 | 1 | 8 | 2 | 33 |
+| 30d | 2026-11-05 | 0 | 6 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-06 | 0 | 6 | 1 | 0 | 0 | 9 |
+| 90d | 2026-09-06 | 0 | 8 | 1 | 1 | 0 | 11 |
+| last180d | 2026-06-08 | 0 | 10 | 1 | 1 | 0 | 13 |
+| 360d | 2025-12-10 | 0 | 12 | 1 | 2 | 0 | 15 |
+| last720d | 2024-12-15 | 1 | 25 | 1 | 8 | 2 | 33 |
 
 ## Release assets
 
@@ -87,6 +87,15 @@ Lowest-scoring checks:
 | [kube-score_1.20.0_windows_armv6.exe](https://github.com/zegl/kube-score/releases/download/v1.20.0/kube-score_1.20.0_windows_armv6.exe) | 14.7 MiB | `native/win/x64` |
 | [kube-score_1.20.0_windows_armv6.tar.gz](https://github.com/zegl/kube-score/releases/download/v1.20.0/kube-score_1.20.0_windows_armv6.tar.gz) | 4.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **22** distros on [repology.org](https://repology.org/project/kube-score). **10** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.20.0` | ✅ latest |
+| Nix unstable | `1.20.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kube-score lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kube-score` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +105,4 @@ Install metadata for kube-score lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T12:34:15Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T05:42:40Z._
