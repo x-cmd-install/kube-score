@@ -48,22 +48,22 @@ x install kube-score
 
 ## 流行度
 
-- **Star**: 3,106 · **Fork**: 203 · **开放 issue**: 187 · **贡献者**: 39
+- **Star**: 3,106 · **Fork**: 205 · **开放 issue**: 187 · **贡献者**: 39
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 410 · **开放 PR**: 1 · **已关闭 issue**: 159 · **开放 issue**: 28 · **提交数**: 797
+- **发布数**: 40 · **已合并 PR**: 410 · **开放 PR**: 3 · **已关闭 issue**: 159 · **开放 issue**: 28 · **提交数**: 797
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 6 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-10 | 0 | 6 | 1 | 0 | 0 | 9 |
-| 90d | 2026-09-10 | 0 | 7 | 1 | 1 | 0 | 10 |
-| last180d | 2026-06-12 | 0 | 10 | 1 | 1 | 0 | 13 |
-| 360d | 2025-12-14 | 0 | 12 | 1 | 2 | 0 | 15 |
-| last720d | 2024-12-19 | 1 | 25 | 1 | 8 | 2 | 33 |
+| 30d | 2026-11-10 | 0 | 6 | 3 | 0 | 0 | 9 |
+| last60d | 2026-10-11 | 0 | 6 | 3 | 0 | 0 | 9 |
+| 90d | 2026-09-11 | 0 | 7 | 3 | 1 | 0 | 10 |
+| last180d | 2026-06-13 | 0 | 10 | 3 | 1 | 0 | 13 |
+| 360d | 2025-12-15 | 0 | 12 | 3 | 2 | 0 | 15 |
+| last720d | 2024-12-20 | 1 | 25 | 3 | 7 | 2 | 33 |
 
 ## Release 资产
 
@@ -87,6 +87,15 @@ x install kube-score
 | [kube-score_1.20.0_windows_armv6.exe](https://github.com/zegl/kube-score/releases/download/v1.20.0/kube-score_1.20.0_windows_armv6.exe) | 14.7 MiB | `native/win/x64` |
 | [kube-score_1.20.0_windows_armv6.tar.gz](https://github.com/zegl/kube-score/releases/download/v1.20.0/kube-score_1.20.0_windows_armv6.tar.gz) | 4.8 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kube-score) 上共有 **22** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.20.0` | ✅ latest |
+| Nix unstable | `1.20.0` | ✅ latest |
+
 ## 改进这些数据
 
 kube-score 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kube-score` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +105,4 @@ kube-score 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T09:09:13Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T12:36:23Z._
