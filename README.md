@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 6 | 4 | 0 | 0 | 9 |
-| last60d | 2026-10-12 | 0 | 6 | 4 | 0 | 0 | 9 |
-| 90d | 2026-09-12 | 0 | 7 | 4 | 1 | 0 | 10 |
-| last180d | 2026-06-14 | 0 | 10 | 4 | 1 | 0 | 13 |
-| 360d | 2025-12-16 | 0 | 12 | 4 | 2 | 0 | 15 |
-| last720d | 2024-12-21 | 1 | 25 | 4 | 7 | 2 | 32 |
+| 30d | 2026-11-12 | 0 | 6 | 4 | 0 | 0 | 9 |
+| last60d | 2026-10-13 | 0 | 6 | 4 | 0 | 0 | 9 |
+| 90d | 2026-09-13 | 0 | 7 | 4 | 1 | 0 | 10 |
+| last180d | 2026-06-15 | 0 | 10 | 4 | 1 | 0 | 13 |
+| 360d | 2025-12-17 | 0 | 12 | 4 | 2 | 0 | 15 |
+| last720d | 2024-12-22 | 1 | 25 | 4 | 7 | 2 | 32 |
 
 ## Release assets
 
@@ -87,15 +87,6 @@ Lowest-scoring checks:
 | [kube-score_1.20.0_windows_armv6.exe](https://github.com/zegl/kube-score/releases/download/v1.20.0/kube-score_1.20.0_windows_armv6.exe) | 14.7 MiB | `native/win/x64` |
 | [kube-score_1.20.0_windows_armv6.tar.gz](https://github.com/zegl/kube-score/releases/download/v1.20.0/kube-score_1.20.0_windows_armv6.tar.gz) | 4.8 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/kube-score). **10** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.20.0` | ✅ latest |
-| Nix unstable | `1.20.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kube-score lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kube-score` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +96,4 @@ Install metadata for kube-score lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:18:17Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:23:12Z._
