@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 6 | 6 | 0 | 0 | 9 |
-| last60d | 2026-10-17 | 0 | 6 | 6 | 0 | 0 | 9 |
-| 90d | 2026-09-17 | 0 | 7 | 6 | 0 | 0 | 10 |
-| last180d | 2026-06-19 | 0 | 10 | 6 | 1 | 0 | 13 |
-| 360d | 2025-12-21 | 0 | 11 | 6 | 2 | 0 | 14 |
-| last720d | 2024-12-26 | 1 | 25 | 6 | 7 | 2 | 32 |
+| 30d | 2026-11-17 | 0 | 6 | 6 | 0 | 0 | 9 |
+| last60d | 2026-10-18 | 0 | 6 | 6 | 0 | 0 | 9 |
+| 90d | 2026-09-18 | 0 | 7 | 6 | 0 | 0 | 10 |
+| last180d | 2026-06-20 | 0 | 10 | 6 | 1 | 0 | 13 |
+| 360d | 2025-12-22 | 0 | 11 | 6 | 2 | 0 | 14 |
+| last720d | 2024-12-27 | 1 | 25 | 6 | 7 | 2 | 32 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kube-score lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T10:52:19Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:20:47Z._
