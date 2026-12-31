@@ -1,48 +1,3 @@
-- repo: wakemeops
-  subrepo: devops
-  binname: kube-score
-  visiblename: kube-score
-  version: 1.19.0
-  origversion: 1.19.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kube-score
-  visiblename: kube-score
-  version: 1.18.0
-  origversion: 1.18.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kube-score
-  visiblename: kube-score
-  version: 1.17.0
-  origversion: 1.17.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kube-score
-  visiblename: kube-score
-  version: 1.16.1
-  origversion: 1.16.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kube-score
-  visiblename: kube-score
-  version: 1.16.0
-  origversion: 1.16.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: aur
   srcname: kube-score
   binname: kube-score
@@ -168,6 +123,30 @@
     - boxjake.romero@protonmail.com
   categories:
     - development
+- repo: vaur
+  srcname: kube-score
+  binname: kube-score
+  visiblename: kube-score
+  version: 1.20.0
+  origversion: 1.20.0-1
+  status: newest
+  summary: Kubernetes object analysis with recommendations for improved reliability and security
+  maintainers:
+    - carsme@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: kube-score-bin
+  binname: kube-score-bin
+  visiblename: kube-score-bin
+  version: 1.20.0
+  origversion: 1.20.0-1
+  status: newest
+  summary: Kubernetes object analysis with recommendations for improved reliability and security
+  maintainers:
+    - omjadas@aur
+  licenses:
+    - MIT
 - repo: wakemeops
   subrepo: devops
   binname: kube-score
@@ -175,6 +154,51 @@
   version: 1.20.0
   origversion: 1.20.0-1~ops2deb
   status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kube-score
+  visiblename: kube-score
+  version: 1.19.0
+  origversion: 1.19.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kube-score
+  visiblename: kube-score
+  version: 1.18.0
+  origversion: 1.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kube-score
+  visiblename: kube-score
+  version: 1.17.0
+  origversion: 1.17.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kube-score
+  visiblename: kube-score
+  version: 1.16.1
+  origversion: 1.16.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kube-score
+  visiblename: kube-score
+  version: 1.16.0
+  origversion: 1.16.0-1~ops2deb
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
