@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,110 · **Forks**: 210 · **Open issues**: 187 · **Contributors**: 39
+- **Stars**: 3,112 · **Forks**: 211 · **Open issues**: 187 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 410 · **Open PRs**: 13 · **Closed issues**: 159 · **Open issues**: 28 · **Commits**: 797
+- **Releases**: 40 · **Merged PRs**: 410 · **Open PRs**: 14 · **Closed issues**: 159 · **Open issues**: 28 · **Commits**: 797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 12 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 6 | 13 | 0 | 0 | 9 |
-| 90d | 2026-10-03 | 0 | 6 | 13 | 0 | 0 | 9 |
-| last180d | 2026-07-05 | 0 | 10 | 13 | 1 | 0 | 13 |
-| 360d | 2026-01-06 | 0 | 11 | 13 | 2 | 0 | 14 |
-| last720d | 2025-01-11 | 1 | 23 | 13 | 7 | 2 | 31 |
+| 30d | 2026-12-03 | 0 | 0 | 13 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 6 | 14 | 0 | 0 | 9 |
+| 90d | 2026-10-04 | 0 | 6 | 14 | 0 | 0 | 9 |
+| last180d | 2026-07-06 | 0 | 10 | 14 | 1 | 0 | 13 |
+| 360d | 2026-01-07 | 0 | 11 | 14 | 2 | 0 | 14 |
+| last720d | 2025-01-12 | 1 | 23 | 14 | 7 | 2 | 31 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kube-score lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T04:59:55Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:33:22Z._
